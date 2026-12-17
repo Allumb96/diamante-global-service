@@ -1,0 +1,74 @@
+DIAMANTE GLOBAL SERVICE — sito web
+=====================================
+
+Contenuto della cartella
+- index.html ........ Home
+- servizi.html ...... Servizi
+- chi-siamo.html .... Chi siamo
+- lavori.html ....... Lavori (con filtro per servizio e "Prima e dopo")
+- contatti.html ..... Contatti (modulo, mappa, domande frequenti)
+- css/stile.css ..... aspetto del sito (colori e caratteri in alto, nella sezione :root)
+- js/sito.js ........ menu su cellulare, filtro lavori, messaggio del modulo
+- img/ .............. logo, foto, favicon
+
+Le pagine si adattano da sole a PC, tablet e cellulare: è un unico sito, non due versioni.
+Su cellulare compaiono il menu a tendina e la barra fissa in basso "Chiama / WhatsApp".
+
+
+1) PROVARLO SUL COMPUTER
+Fate doppio clic su index.html: si apre nel browser e potete navigare tra le pagine.
+
+
+2) COSA COMPLETARE PRIMA DI PUBBLICARE
+Cercate in tutti i file .html il testo tra parentesi quadre [ ] e sostituitelo con i vostri dati:
+[Il vostro telefono], [La vostra email], [Città e zona servita], [Orari di apertura],
+[vostra città], [anno], [numero] (partita IVA), [tempo di risposta], [orari],
+[Nome Cognome] e [Ruolo] della squadra, [Zona · anno] dei lavori, le recensioni.
+
+Numeri cliccabili (sono in tutte e 5 le pagine, usate "Trova e sostituisci" dell'editor):
+- tel:+390000000000        -> tel:+39 seguito dal vostro numero, senza spazi (es. tel:+393331234567)
+- https://wa.me/390000000000 -> https://wa.me/39 seguito dal numero WhatsApp, senza spazi né +
+- mailto:info@example.com  -> mailto: seguito dalla vostra email
+
+Recensioni: incollate solo recensioni vere di clienti (per esempio copiate da Google).
+
+
+3) IL MODULO DI RICHIESTA PREVENTIVO
+Il sito non ha un server, quindi il modulo da solo non invia email: per ora mostra un messaggio
+che invita a chiamare. Per ricevere le richieste via email il modo più semplice è:
+- Formspree (formspree.io): create un modulo gratuito, vi danno un indirizzo tipo
+  https://formspree.io/f/abcd1234 -> mettetelo al posto di action="#" nei due <form>
+  (in index.html e contatti.html).
+- Oppure, se pubblicate su Netlify: aggiungete  name="preventivo" data-netlify="true"
+  dentro il tag <form>.
+
+
+4) MAPPA
+Le mappe (img/mappa.svg e img/mappa-larga.svg) sono disegni segnaposto.
+Per una mappa vera: Google Maps -> cercate la sede -> Condividi -> Incorpora una mappa,
+copiate il codice <iframe> e mettetelo al posto dell'<img> della mappa in chi-siamo.html
+e contatti.html (aggiungete style="width:100%;height:360px;border:0").
+
+
+5) IMMAGINI
+Le foto fornite nel materiale grafico sono indicate come generate con IA e dimostrative:
+non mostrano lavori né dipendenti reali. Prima di pubblicare sostituitele con foto vostre
+(stesso nome file nella cartella img/, così non dovete toccare l'HTML), oppure indicatele
+come "immagine illustrativa". Vale soprattutto per: squadra.webp, squadra-banner.webp,
+ritratto-1..4.webp e le foto della pagina Lavori.
+Formato consigliato: .webp o .jpg, almeno 1200 px di larghezza per le foto grandi.
+
+
+6) PUBBLICARLO ONLINE
+Qualsiasi hosting va bene (è un sito statico). Il modo più rapido:
+- Netlify Drop (app.netlify.com/drop): trascinate l'intera cartella e il sito è online;
+  poi potete collegare il vostro dominio.
+- Oppure caricate tutta la cartella via FTP sul vostro hosting (Aruba, Register, ecc.).
+
+
+7) PRIVACY E COOKIE
+I link "Privacy" e "Cookie" nel piè di pagina sono vuoti (#): servono le vostre pagine di
+informativa (in Italia sono obbligatorie per un sito con modulo di contatto).
+Il sito carica i caratteri da Google Fonts: se preferite non usare servizi esterni,
+togliete le tre righe <link ... fonts.googleapis/gstatic ...> da ogni pagina: il sito
+userà caratteri di sistema simili.
